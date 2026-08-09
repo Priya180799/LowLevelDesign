@@ -1,6 +1,6 @@
-package org.example;
+package Elevator;
 
-import org.example.enums.Direction;
+import Elevator.enums.Direction;
 
 public class ElevatorCar {
     int id;

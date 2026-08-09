@@ -9,7 +9,7 @@ public class Game {
 
    public void initializeGame(){
         players = new LinkedList<>();
-        Player P1= new Player("Udit",PieceType.X);
+        Player P1= new Player("Shruti",PieceType.X);
         Player P2= new Player("Priya", PieceType.O);
         players.offer(P1);
         players.offer(P2);

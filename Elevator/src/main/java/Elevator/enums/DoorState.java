@@ -1,4 +1,4 @@
-package org.example.enums;
+package Elevator.enums;
 
 public enum DoorState {
     OPEN,

@@ -8,7 +8,7 @@ public class Main {
         System.out.println("Game ends!");
         switch (result) {
             case WIN:
-                System.out.print(ticTacToeGame.winner.getName() + " 1,1wins the game");
+                System.out.print(ticTacToeGame.winner.getName() + " wins the game");
                 break;
             case DRAW:
                 System.out.print("It's a DRAW");

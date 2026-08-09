@@ -1,7 +1,7 @@
 package ProducerConsumerSynchronized;
 
 public class Main {
-    public static void main (String[] args) {
+     static void main (String[] args) {
         System.out.println("Producer Consumer demo");
         ProducerConsumer obj = new ProducerConsumer(2);
         Thread producerThread = new Thread(() -> {

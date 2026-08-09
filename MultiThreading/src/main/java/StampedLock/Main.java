@@ -1,7 +1,7 @@
 package StampedLock;
 
 public class Main {
-    public static void main (String[] args) {
+    static void main (String[] args) {
         int x = 2, y = 5;
         Distance obj = new Distance(x, y);
 

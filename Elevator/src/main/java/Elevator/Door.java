@@ -1,5 +1,5 @@
-package org.example;
-import org.example.enums.DoorState;
+package Elevator;
+import Elevator.enums.DoorState;
 
 public class Door {
     private DoorState doorState;
