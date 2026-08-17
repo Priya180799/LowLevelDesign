@@ -21,27 +21,9 @@ public class Main {
         }
         executor.shutdown();
 
-        }
     }
-    class CustomThreadFactory implements ThreadFactory {
+}
 
-        @Override
-        public Thread newThread(Runnable r) {
-            //Runnable data type is used for an object containing a specific block of logic that can be executed.
-            Thread t= new Thread(r);
-            t.setDaemon(false);
-            t.setPriority(Thread.NORM_PRIORITY);
-            return t;
-        }
-    }
-
-     class CustomRejectedExecutionHandler implements RejectedExecutionHandler{
-
-        @Override
-        public void rejectedExecution(Runnable r, ThreadPoolExecutor executor) {
-            System.out.println("Task Rejected" + r.toString());
-        }
-    }
 
 
 
